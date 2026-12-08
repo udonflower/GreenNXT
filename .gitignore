@@ -1,0 +1,16 @@
+# Python
+backend/.venv/
+backend/.env
+backend/data/*.db
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+.idea/
+.vscode/
